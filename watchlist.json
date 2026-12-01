@@ -1,0 +1,720 @@
+{
+ "watchlist_version": 1,
+ "note": "Public vendor documentation pages cited by the George FW Toolkit site. Fetched read-only. Hashes are of the fetched page body; a change means the vendor edited the page.",
+ "entries": [
+  {
+   "url": "https://apps.juniper.net/feature-explorer/feature/4828",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://community.fortinet.com/fortigate-3/technical-tip-how-to-check-the-hit-count-first-hit-last-hit-and-established-session-count-for-single-or-multiple-firewall-policies-through-cli-and-gui-111903",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/container-fortios/7.2.2/cli-reference/939799654/config-firewall-vip",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.0.0/sd-wan-sd-branch-deployment-guide/629003/viewing-the-fortigate-routing-table",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.0/fortinet-carrier-grade-nat-field-reference-architecture-guide/388957/ip-pool-diagnose-commands",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.0/fortinet-carrier-grade-nat-field-reference-architecture-guide/627536/port-block-allocation",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.2/administration-guide/510402/static-virtual-ips",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.2/cli-reference/306021697/config-firewall-address",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.3/administration-guide/702257",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.3/cli-reference/253375604/diagnose-firewall",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.6/administration-guide/627485/subcommands",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.6/administration-guide/756731/remote-administrators-with-tacacs-vsa-attributes",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.6/cli-reference/390485493/config-system-admin",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/7.6.6/cli-reference/555694309/config-user-tacacs",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.0/cli-reference/182407590/config-firewall-ippool",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.0/cli-reference/200835411/config-router-static",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.0/cli-reference/229031989/execute-backup",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.0/cli-reference/235530229/diagnose-sys",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.0/cli-troubleshooting-cheat-sheet/420966/cli-troubleshooting-cheat-sheet",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.2/administration-guide/996846/ha-primary-unit-selection-criteria",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.2/hyperscale-firewall-guide/508865/displaying-ip-pool-usage-information",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/document/fortigate/8.0.3/administration-guide/44240/ipsec-related-diagnose-commands",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.fortinet.com/product/fortigate/7.6",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/network-security/ipsec-vpn/administration/set-up-site-to-site-vpn/set-up-an-ike-gateway",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/network-security/ipsec-vpn/administration/troubleshooting/test-vpn-connectivity",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/network-security/ipsec-vpn/administration/troubleshooting/troubleshooting-site-to-site-vpn-issues-using-cli",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/administration/authentication/authentication-types/tacacs",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/administration/authentication/configure-tacacs-accounting",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/administration/authentication/configure-tacacs-authentication",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/administration/firewall-administration/manage-configuration-backups/revert-firewall-configuration-changes",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/administration/firewall-administration/manage-configuration-backups/save-and-export-firewall-configurations",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/administration/firewall-administration/manage-firewall-administrators/configure-an-admin-role-profile/configure-an-admin-role-profile-pan-os",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/help/12-2/device/device-authentication-profile/configure-an-authentication-profile",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/help/12-2/device/device-server-profiles-tacacs",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/networking/configure-service-routes",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/networking/nat/destination-nat",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/networking/nat/nat-policy-rules",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/networking/ospf/confirm-ospf-operations",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/pan-os-cli-quick-start/cli-cheat-sheet-ha",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/pan-os-cli-quick-start/cli-cheat-sheet-networking",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/pan-os-cli-quick-start/use-the-cli/commit-configuration-changes",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/pan-os-cli-quick-start/use-the-cli/load-a-partial-configuration",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/pan-os-cli-quick-start/use-the-cli/test-the-configuration",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/ngfw/pan-os-cli-quick-start/use-the-cli/use-secure-copy-to-import-and-export-files",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/pan-os",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/pan-os/11-1/pan-os-admin/monitoring/view-policy-rule-usage",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://docs.paloaltonetworks.com/pan-os/8-1/pan-os-release-notes/pan-os-8-1-release-information/cli-and-xml-api-changes-in-pan-os-8-1/authentication-cli-api-changes",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://geekmungus.co.uk/?p=4234",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://gitgit.ee/palo-alto-site-to-site-ipsec-vpn-cli-config.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/GoogleCloudPlatform/community/blob/master/archived/using-cloud-vpn-with-juniper-srx/index.md",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/PaloAltoNetworks/terraform-provider-panos/blob/main/docs/resources/bgp_redistribution_routing_profile.md",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/PaloAltoNetworks/terraform-provider-panos/blob/main/docs/resources/ike_gateway.md",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/PaloAltoNetworks/terraform-provider-panos/blob/main/docs/resources/ipsec_tunnel.md",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/PaloAltoNetworks/terraform-provider-panos/blob/main/docs/resources/nat_policy_rules.md",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/PaloAltoNetworks/terraform-provider-panos/blob/main/docs/resources/ospf_redistribution_routing_profile.md",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/PaloAltoNetworks/terraform-provider-panos/blob/main/docs/resources/virtual_router_static_route_ipv4.md",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/aerleon/aerleon",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/falshaw/fwmigrate",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/fortinetdev/terraform-provider-fortios/blob/main/website/docs/r/fortios_router_bgp.html.markdown",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/fortinetdev/terraform-provider-fortios/blob/main/website/docs/r/fortios_router_ospf.html.markdown",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://github.com/fortinetdev/terraform-provider-fortios/blob/main/website/docs/r/fortios_router_static.html.markdown",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClaaCAC&lang=en_US",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClcLCAS&lang=en_US",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClcRCAS",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000Cm9uCAC&lang=en_US",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA14u0000008XQ2CAM&lang=en_US",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA14u000000kEZrCAM",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA14u000000kEZrCAM&lang=en_US",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://supportportal.juniper.net/s/article/SRX-Getting-Started-Configure-OSPF",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://techpost.hpe.com/articles/srx4600-cgn-configuration-breakdown/article/",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.cisco.com/c/en/us/td/docs/security/asa/asa-cli-reference/A-H/asa-command-ref-A-H/aa-ac-commands.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.cisco.com/c/en/us/td/docs/security/asa/asa920/configuration/general/asa-920-general-config/aaa-tacacs.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.cisco.com/c/en/us/td/docs/security/asa/asa920/configuration/general/asa-920-general-config/admin-management.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.cisco.com/c/en/us/td/docs/security/asa/compatibility/asamatrx.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/en_US/junos/topics/concept/security-system-log-message-overview.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/en_US/junos/topics/topic-map/troubleshooting-bgp-sessions.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/en_US/junos12.1x46/topics/task/configuration/nat-security-proxy-arp-configuring-cli.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/en_US/release-independent/junos/topics/task/configuration/ex-series-rescue-configuration-reverting.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/software/jseries/junos93/jseries-config-guide-basic/loading-a-previous-configuration-file-with-the-cli.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/software/junos-security/junos-security96/junos-security-swconfig-security/id-41143.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/chassis-cluster-security-devices/topics/topic-map/security-chassis-cluster-redundancy-group-failover.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/chassis-cluster-security-devices/topics/topic-map/security-chassis-cluster-verification.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-evo/cli/topics/topic-map/junos-configuration-managing.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/commit.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-interfaces-terse.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-route-all.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-route-protocol.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-ike-security-associations.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-ipsec-security-associations.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-nat-destination-rule.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-nat-source-deterministic.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-nat-source-pool.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-nat-source-rule.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-nat-static-rule.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/command/show-security-shadow-policies-logical-system.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/accounting-edit-system.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/advpn-edit-security.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/load.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/security-edit-address-address-book.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/security-edit-dynamic.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/security-edit-host-security-logging.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/security-edit-log-security-logging.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/security-edit-permit-persistent-nat.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/static-edit-routing-options.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/cli-reference/topics/ref/statement/tacplus-server-edit-system.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/denial-of-service/denial-of-service.pdf",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/nat/topics/topic-map/nat-source.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/nat/topics/topic-map/nat-static.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/ospf/topics/topic-map/verifying-and-monitoring-ospf-configuration.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/release-notes/23.4/junos-release-notes-23.4r2/junos-release-notes-23.4r2.pdf",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/security-policies/topics/topic-map/monitoring-troubleshooting-security-policy.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/security-policies/topics/topic-map/security-address-books-sets.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/user-access/topics/topic-map/junos-os-access-privileges.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/user-access/topics/topic-map/junos-os-authentication-order.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/user-access/topics/topic-map/user-access-tacacs-authentication.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/vpn-ipsec/topics/task/troubleshoot-vpn-that-is-up-not-passing-traffic.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/vpn-ipsec/topics/topic-map/security-auto-discovery-vpns.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://www.juniper.net/documentation/us/en/software/junos/vpn-ipsec/topics/topic-map/security-vpns-for-ikev2.html",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  },
+  {
+   "url": "https://zyranacademy.com/guides/juniper-srx-route-based-ipsec-vpn/",
+   "first_checked": "2026-12-01",
+   "sha256": null,
+   "fail_count": 0
+  }
+ ]
+}
