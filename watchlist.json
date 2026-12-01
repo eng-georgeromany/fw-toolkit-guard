@@ -5,8 +5,9 @@
   {
    "url": "https://apps.juniper.net/feature-explorer/feature/4828",
    "first_checked": "2026-12-01",
-   "sha256": null,
-   "fail_count": 0
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+   "fail_count": 0,
+   "note_proof": "temporary wrong hash for the first manual-run proof"
   },
   {
    "url": "https://community.fortinet.com/fortigate-3/technical-tip-how-to-check-the-hit-count-first-hit-last-hit-and-established-session-count-for-single-or-multiple-firewall-policies-through-cli-and-gui-111903",
