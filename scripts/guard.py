@@ -82,19 +82,37 @@ def main():
             print("skipped (unwatchable): %s" % url)
             continue
         try:
-            body = fetch(url)
-            h = hashlib.sha256(normalize(body)).hexdigest()
+            # Fetch twice, seconds apart. If the page cannot even agree with itself
+            # inside one run (rotating counters, A/B content), hashing cannot watch it.
+            h1 = hashlib.sha256(normalize(fetch(url))).hexdigest()
+            time.sleep(3)
+            h2 = hashlib.sha256(normalize(fetch(url))).hexdigest()
             e["fail_count"] = 0
+            if h1 != h2:
+                e["vol_runs"] = e.get("vol_runs", 0) + 1
+                print("volatile this run (%s in a row), not compared: %s" % (e["vol_runs"], url))
+                continue
+            e["vol_runs"] = 0
+            h = h1
             if e["sha256"] is None:
                 e["sha256"] = h
                 e["last_seen"] = time.strftime("%Y-%m-%d")
                 recorded += 1
-            elif e["sha256"] != h:
-                old, e["sha256"] = e["sha256"], h
-                e["last_seen"] = time.strftime("%Y-%m-%d")
-                changed += 1
-                report(url, "The cited page changed.\n\n- URL: %s\n- old hash: `%s`\n- new hash: `%s`\n- first checked: %s\n\nSomeone should re-read the page and decide whether the site's commands or registry need an update. Nothing was changed automatically."
-                       % (url, old[:16], h[:16], e.get("first_checked", "?")))
+            elif e["sha256"] == h:
+                e.pop("pending", None)
+            else:
+                # A change must show the SAME new hash on two consecutive runs before
+                # it is reported: real edits stay changed; edge/A-B variants flap.
+                if e.get("pending") == h:
+                    old, e["sha256"] = e["sha256"], h
+                    e.pop("pending", None)
+                    e["last_seen"] = time.strftime("%Y-%m-%d")
+                    changed += 1
+                    report(url, "The cited page changed (confirmed identical on two consecutive runs).\n\n- URL: %s\n- old hash: `%s`\n- new hash: `%s`\n- first checked: %s\n\nSomeone should re-read the page and decide whether the site's commands or registry need an update. Nothing was changed automatically."
+                           % (url, old[:16], h[:16], e.get("first_checked", "?")))
+                else:
+                    e["pending"] = h
+                    print("change pending confirmation next run: %s" % url)
         except Exception as ex:
             e["fail_count"] = e.get("fail_count", 0) + 1
             print("fetch failed (%s) %s: %s" % (e["fail_count"], url, ex))
