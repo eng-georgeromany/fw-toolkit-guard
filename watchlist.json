@@ -180,9 +180,8 @@
   {
    "url": "https://docs.paloaltonetworks.com/network-security/ipsec-vpn/administration/troubleshooting/troubleshooting-site-to-site-vpn-issues-using-cli",
    "first_checked": "2026-12-01",
-   "sha256": "c3dbc63c121703e87d079cc9a1006d83cbd185fe22f8e7af4faff7e3d5f27bce",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://docs.paloaltonetworks.com/ngfw/administration/authentication/authentication-types/tacacs",
@@ -215,16 +214,14 @@
   {
    "url": "https://docs.paloaltonetworks.com/ngfw/administration/firewall-administration/manage-configuration-backups/save-and-export-firewall-configurations",
    "first_checked": "2026-12-01",
-   "sha256": "af2e76f82165c3f93f65b50ca8bb31c3777126f79392c2000f1a1a28329f6589",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://docs.paloaltonetworks.com/ngfw/administration/firewall-administration/manage-firewall-administrators/configure-an-admin-role-profile/configure-an-admin-role-profile-pan-os",
    "first_checked": "2026-12-01",
-   "sha256": "f87c60be07d752d6c39751e2f4bb152ce351e8593c290183b2ef35732e139416",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://docs.paloaltonetworks.com/ngfw/help/12-2/device/device-authentication-profile/configure-an-authentication-profile",
@@ -327,9 +324,8 @@
   {
    "url": "https://docs.paloaltonetworks.com/pan-os/8-1/pan-os-release-notes/pan-os-8-1-release-information/cli-and-xml-api-changes-in-pan-os-8-1/authentication-cli-api-changes",
    "first_checked": "2026-12-01",
-   "sha256": "e7c8ad973c78674a348d0935cdca45e52feb4d02e0b54e2b2a61a63d9a5fa0d5",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://geekmungus.co.uk/?p=4234",
@@ -432,51 +428,44 @@
   {
    "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClaaCAC&lang=en_US",
    "first_checked": "2026-12-01",
-   "sha256": "0b483e3da3fb3c8e45632dbdab8edaf417590f93d94d9d42d417445d2a4e4171",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClcLCAS&lang=en_US",
    "first_checked": "2026-12-01",
-   "sha256": "a6bae2da16cb9ddb9acab2a54c5f9311d15b55795f1a1bd2b593502c262e002b",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000ClcRCAS",
    "first_checked": "2026-12-01",
-   "sha256": "b498482ad49c837692bd8ee3d2913621dc5eb54ab59694b4516c2b1ca8d713cb",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA10g000000Cm9uCAC&lang=en_US",
    "first_checked": "2026-12-01",
-   "sha256": "496abde7e379e204147f87cb3da1165db66bb9372900ab0b242100a76803fba4",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA14u0000008XQ2CAM&lang=en_US",
    "first_checked": "2026-12-01",
-   "sha256": "fe9d96e3638493f43485e455d04a66d537698dad2e15d0530d05013ff69023fc",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA14u000000kEZrCAM",
    "first_checked": "2026-12-01",
-   "sha256": "6f439910ef0f18252c66952bbbc659e1f133e37e5653ee90f1d72114b5091578",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://knowledgebase.paloaltonetworks.com/KCSArticleDetail?id=kA14u000000kEZrCAM&lang=en_US",
    "first_checked": "2026-12-01",
-   "sha256": "5955fe57d5bde18683d6650dbb62094b2fc6034589a4159156b36f04f69025d5",
-   "fail_count": 0,
-   "last_seen": "2026-12-01"
+   "sha256": null,
+   "fail_count": 0
   },
   {
    "url": "https://supportportal.juniper.net/s/article/SRX-Getting-Started-Configure-OSPF",
