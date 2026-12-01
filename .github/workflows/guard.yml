@@ -6,9 +6,9 @@ on:
         description: 'Close open [guard] false-positive issues first (one-off)'
         type: boolean
         default: false
-  # Weekly schedule DISABLED until George enables it explicitly:
-  # schedule:
-  #   - cron: '17 4 * * 1'
+  # Weekly schedule ENABLED by George 2026-12-02 (after two quiet manual runs).
+  schedule:
+    - cron: '17 4 * * 1'
 
 permissions:
   contents: write
