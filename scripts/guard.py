@@ -6,7 +6,19 @@ with the stored hash. First sight of a page records its hash without an issue.
 A changed hash (or 2 consecutive fetch failures) opens or updates one GitHub
 issue per URL. It never touches the site, the registry, or anything else.
 """
-import json, os, sys, hashlib, urllib.request, urllib.error, time
+import json, os, re, sys, hashlib, urllib.request, urllib.error, time
+
+def normalize(body):
+    """Reduce a page body to its stable text: drop scripts, styles, comments and
+    markup, collapse whitespace. Raw-body hashes fire on CDN/network variants;
+    the visible text is what a doc edit actually changes."""
+    s = body.decode("utf-8", "ignore")
+    s = re.sub(r"(?is)<script[^>]*>.*?</script>", " ", s)
+    s = re.sub(r"(?is)<style[^>]*>.*?</style>", " ", s)
+    s = re.sub(r"(?is)<!--.*?-->", " ", s)
+    s = re.sub(r"(?s)<[^>]+>", " ", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip().encode()
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "eng-georgeromany/fw-toolkit-guard")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -66,9 +78,12 @@ def main():
     changed = failed = recorded = 0
     for e in entries:
         url = e["url"]
+        if e.get("unwatchable"):
+            print("skipped (unwatchable): %s" % url)
+            continue
         try:
             body = fetch(url)
-            h = hashlib.sha256(body).hexdigest()
+            h = hashlib.sha256(normalize(body)).hexdigest()
             e["fail_count"] = 0
             if e["sha256"] is None:
                 e["sha256"] = h
